@@ -33,7 +33,7 @@ class TopicsController extends BaseController {
                 : '';
 
             $rows_html .=
-                '<tr class="topicsor">'.
+                '<tr class="topic_row">'.
                 '<td><a href="?controller=topics&action=show&id=' . $tid . '"><p>' . $name . '</p></a>' . $admin_delete . '</td>'.
                 '<td><p>' . $count . '</p></td>'.
                 '<td><p>' . $last_created . '</td>'.
@@ -148,10 +148,10 @@ class TopicsController extends BaseController {
                 : '';
 
             $posts_html .=
-                '<table width="550" style="margin-top: 10" cellspacing="0" cellpadding="5" border="0" class="topicsor szegely">'.
+                '<table width="550" style="margin-top: 10" cellspacing="0" cellpadding="5" border="0" class="topic_row border">'.
                 '<tr valign="top">'.
                 '<td rowspan="3" width="100"><center>'.
-                '<p class="nev">' . $author_e . ' ' . $admin_delete . '</p>'.
+                '<p class="username">' . $author_e . ' ' . $admin_delete . '</p>'.
                 '<img src="' . $author_avatar . '" width="50" height="50" style="margin-top: 10">'.
                 '</center></td>'.
                 '<td>'.
@@ -178,14 +178,14 @@ class TopicsController extends BaseController {
                 '<input type="hidden" name="controller" value="posts">'.
                 '<input type="hidden" name="action" value="new">'.
                 '<input type="hidden" name="topic_id" value="' . $topic_id . '">'.
-                '<input type="submit" value="ÚJ HOZZÁSZÓLÁS" class="topicsor">'.
+                '<input type="submit" value="ÚJ HOZZÁSZÓLÁS" class="topic_row">'.
                 '</form></center></p>';
         }
 
         $this->template->assign('topic_name',     e($topic[1]));
         $this->template->assign('pagination',     '<p style="text-align: left; margin-left: 50">Oldalak: ' . $pagination_html . '</p>');
         $this->template->assign('new_post_form',  $new_post_button);
-        $this->template->assign('posts',          $posts_html != '' ? $posts_html : '<p class="szoveg">A téma üres</p>');
+        $this->template->assign('posts',          $posts_html != '' ? $posts_html : '<p class="text">A téma üres</p>');
         $this->render('show');
     }
 

@@ -15,7 +15,7 @@ class MessagesController extends BaseController {
         );
 
         if (count($messages) == 0) {
-            $this->template->assign('rows_html', '<p class="szoveg">Nincs privát üzeneted!</p>');
+            $this->template->assign('rows_html', '<p class="text">Nincs privát üzeneted!</p>');
             $this->render('index');
             return;
         }
@@ -30,20 +30,20 @@ class MessagesController extends BaseController {
 
             $rows_html .=
                 '<tr>'.
-                '<td class="topicsor szoveg"><a href="?controller=messages&action=show&id=' . $mid . '">' . $sender . '</a></td>'.
-                '<td class="topicsor szoveg">' . $sent_at . '</td>'.
-                '<td class="topicsor szoveg">' . $status . '</td>'.
-                '<td class="topicsor szoveg"><a href="?controller=messages&action=destroy&id=' . $mid . '"><img src="images/delpriv.gif" border="0" title="Üzenet törlés"></a></td>'.
-                '<td class="topicsor szoveg"><a href="?controller=users&action=show&username=' . rawurlencode($sender_raw) . '"><img src="images/nevjegy.gif" border="0" title="Névjegykártya"></a></td>'.
+                '<td class="topic_row text"><a href="?controller=messages&action=show&id=' . $mid . '">' . $sender . '</a></td>'.
+                '<td class="topic_row text">' . $sent_at . '</td>'.
+                '<td class="topic_row text">' . $status . '</td>'.
+                '<td class="topic_row text"><a href="?controller=messages&action=destroy&id=' . $mid . '"><img src="images/delpriv.gif" border="0" title="Üzenet törlés"></a></td>'.
+                '<td class="topic_row text"><a href="?controller=users&action=show&username=' . rawurlencode($sender_raw) . '"><img src="images/nevjegy.gif" border="0" title="Névjegykártya"></a></td>'.
                 '</tr>';
         }
 
         $this->template->assign('rows_html', '<center><table width="100%" border="0" cellpadding="5" cellspacing="3">'.
-            '<tr><td width="100" class="topicsor szoveg"><i>Feladó</i></td>'.
-            '<td width="200" class="topicsor szoveg"><i>Dátum</i></td>'.
-            '<td class="topicsor szoveg"><i>Státusz</i></td>'.
-            '<td class="topicsor szoveg" width="50"><i>T</i></td>'.
-            '<td class="topicsor szoveg" width="50"><i>N</i></td></tr>'.
+            '<tr><td width="100" class="topic_row text"><i>Feladó</i></td>'.
+            '<td width="200" class="topic_row text"><i>Dátum</i></td>'.
+            '<td class="topic_row text"><i>Státusz</i></td>'.
+            '<td class="topic_row text" width="50"><i>T</i></td>'.
+            '<td class="topic_row text" width="50"><i>N</i></td></tr>'.
             $rows_html . '</table></center>');
         $this->render('index');
     }
@@ -71,10 +71,10 @@ class MessagesController extends BaseController {
         $sender_web    = $sender_row ? e(safe_url('http://' . $sender_row[3])) : '#';
 
         $card_html =
-            '<table width="550" style="margin-top: 10" cellspacing="0" cellpadding="5" border="0" class="topicsor szegely">'.
+            '<table width="550" style="margin-top: 10" cellspacing="0" cellpadding="5" border="0" class="topic_row border">'.
             '<tr valign="top">'.
             '<td rowspan="3" width="100"><center>'.
-            '<p class="nev">' . e($message[1]) . '</p>'.
+            '<p class="username">' . e($message[1]) . '</p>'.
             '<img src="' . $sender_avatar . '" width="50" height="50" style="margin-top: 10">'.
             '</center></td>'.
             '<td>'.

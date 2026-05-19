@@ -21,7 +21,7 @@ class SettingsController extends BaseController {
         $this->template->assign('theme_options',    $options);
         $this->template->assign('upload_form',
             is_logged_in()
-                ? '<center><p class="alcim">Új stíluslap feltöltése</p></center>'.
+                ? '<center><p class="subtitle">Új stíluslap feltöltése</p></center>'.
                   '<form enctype="multipart/form-data" action="?controller=settings&action=theme_update" method="post">'.
                   csrf_field().
                   'Feltöltendő stíluslap: <input type="file" name="theme_file">'.

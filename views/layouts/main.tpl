@@ -2,15 +2,15 @@
 <head>
   <title>{{site_title}} (BeeSis Forum)</title>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <link rel="StyleSheet" href="styles/{{theme}}" type="text/css" />
+  <link rel="StyleSheet" href="styles/{{theme}}?v=2" type="text/css" />
 </head>
-<body class="alap">
-<center class="alap">
+<body class="base">
+<center class="base">
 
-<table border="0" width="760" class="nagyszegely bg">
+<table border="0" width="760" class="wide_border bg">
 <tr>
 <td>
-<p class="focim">{{site_title}}</p>
+<p class="title">{{site_title}}</p>
 </td>
 <td>
 <div align="right">
@@ -25,7 +25,7 @@
 &nbsp;
 {{content}}
 </td>
-<td width="170" class="bg3">
+<td width="170" class="sidebar_bg">
 {{admin_banner}}
 {{sidebar}}
 </td>

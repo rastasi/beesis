@@ -1,4 +1,4 @@
-<p class="alcim">Adatmódosítás Eredménye</p>
+<p class="subtitle">Adatmódosítás Eredménye</p>
 <center>
 <table width="100%" cellpadding="10">
 	<tr><td>

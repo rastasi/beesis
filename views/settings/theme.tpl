@@ -1,4 +1,4 @@
-<center><p class="alcim">Skin választása</p></center>
+<center><p class="subtitle">Skin választása</p></center>
 
 <form action="?controller=settings&action=theme_update" method="post">
 	{{csrf_field}}

@@ -1,4 +1,4 @@
-<center><p class="alcim">Új Téma létrehozása</p></center>
+<center><p class="subtitle">Új Téma létrehozása</p></center>
 <form action="?controller=topics&action=create" method="post" style="margin-left: 10">
 	{{csrf_field}}
 	Kategória:

@@ -1,5 +1,5 @@
-<center><p class="alcim">Új avatar feltöltése</p></center>
-<center class="szoveg">
+<center><p class="subtitle">Új avatar feltöltése</p></center>
+<center class="text">
 A BeeSis 50x50 pixeles, JPG vagy GIF formátumú fájlokat képes helyesen megjeleníteni.
 <p>{{status_message}}</p>
 <table border="0" width="450" align="center" cellpadding="2" cellspacing="2">

@@ -1,27 +1,87 @@
-A:link {color: #000000}
-A:visited {color: #000000}
-A:active {color: #000000}
-A:hover {color: #eeeeee; text-decoration: none}
+a:link {
+	color: #000000;
+}
 
-.bg {background-color: #f4d5b9}
-.bg2 {background-color: #fef8d6}
-.bg3 {background-color: }
+a:visited {
+	color: #000000;
+}
 
-.menu_font {font-weight: bold; text-align: center; font-variant: small-caps; background-color: #f47300; border-color: black; border-width:1px; border-style:solid; color: black}
+a:active {
+	color: #000000;
+}
 
-.nev {font-size: 17}
-.szegely	{border-style: solid; border-width: 1px;}
-.tema	{font-size: 20; margin: 10}
+a:hover {
+	color: #eeeeee;
+	text-decoration: none;
+}
 
-.alcim {font-weight: bold; text-align: center; font-variant: small-caps; background-color: #f47300; border-color: black; border-width:1px; border-style: solid; color: black}
+.bg {
+	background-color: #f4d5b9;
+}
 
-input, textarea {background-color: #f4d5b9; color: black; border-style: solid; border-width: 1px; border-color: black}
+.bg_alt {
+	background-color: #fef8d6;
+}
 
-.focim {font-size: 50; text-align: center; margin: 3;}
-.alap {background-color: #f47300; color: black; font-family: arial}
+.menu_font {
+	font-weight: bold;
+	text-align: center;
+	font-variant: small-caps;
+	background-color: #f47300;
+	border-color: black;
+	border-width: 1px;
+	border-style: solid;
+	color: black;
+}
 
-.nagyszegely	{
-					border-style: solid; 
-					border-width: 1px;
-					color: black;
-				}
+.username {
+	font-size: 17px;
+}
+
+.border {
+	border-style: solid;
+	border-width: 1px;
+}
+
+.topic {
+	font-size: 20px;
+	margin: 10px;
+}
+
+.subtitle {
+	font-weight: bold;
+	text-align: center;
+	font-variant: small-caps;
+	background-color: #f47300;
+	border-color: black;
+	border-width: 1px;
+	border-style: solid;
+	color: black;
+}
+
+input,
+textarea {
+	background-color: #f4d5b9;
+	color: black;
+	border-style: solid;
+	border-width: 1px;
+	border-color: black;
+}
+
+.title {
+	font-size: 50px;
+	text-align: center;
+	margin: 3px;
+}
+
+.base {
+	background-color: #f47300;
+	color: black;
+	font-family: arial;
+}
+
+.wide_border {
+	border-style: solid;
+	border-width: 1px;
+	color: black;
+}

@@ -1,4 +1,4 @@
-<center><p class="alcim">Téma választása</p></center>
+<center><p class="subtitle">Téma választása</p></center>
 
 <table border="0" width="100%" cellpadding="2" cellspacing="2">
 	<tr>

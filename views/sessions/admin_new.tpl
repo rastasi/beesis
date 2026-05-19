@@ -1,4 +1,4 @@
-<center><p class="alcim">Bejelentkezés mint adminisztrátor</p></center>
+<center><p class="subtitle">Bejelentkezés mint adminisztrátor</p></center>
 
 <form action="?controller=sessions&action=admin_create" method="post">
 	{{csrf_field}}

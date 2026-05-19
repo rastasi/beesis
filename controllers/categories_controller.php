@@ -58,12 +58,12 @@ class CategoriesController extends BaseController {
 
                 $body_html =
                     '<table width="100%" border="0" cellpadding=3 cellspacing=3>'.
-                    '<tr class="topicsor">'.
+                    '<tr class="topic_row">'.
                     '<td width="80">Témák</td>'.
                     '<td width="80">Hozzászólások</td>'.
                     '<td>Utolsó hozzászólás</td>'.
                     '</tr>'.
-                    '<tr class="topicsor">'.
+                    '<tr class="topic_row">'.
                     '<td>' . $topic_count . ' db</td>'.
                     '<td>' . $post_count_total . ' db</td>'.
                     '<td>' . $last_post_html . '</td>'.
@@ -74,7 +74,7 @@ class CategoriesController extends BaseController {
             $blocks_html .=
                 '<table style="margin-top: 2; margin-bottom: 2;" width="100%"><tr><td>'.
                 '<img src="images/gnome-folder.gif" align="left" border="0">'.
-                '<a href="?controller=topics&action=index&category_id=' . $cat_id . '"><p class="tema">' . $cat_name . '</p></a>'.
+                '<a href="?controller=topics&action=index&category_id=' . $cat_id . '"><p class="topic">' . $cat_name . '</p></a>'.
                 '<p style="margin-left: 20;margin-top: 0"><i>' . $cat_description . '</i></p>'.
                 $body_html.
                 '</td></tr></table>';

@@ -1,4 +1,4 @@
-<center><p class="alcim">Taglista</p></center>
+<center><p class="subtitle">Taglista</p></center>
 
 <center>
 <table border="0" width="100%" cellspacing="10">

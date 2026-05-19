@@ -1,4 +1,4 @@
-<center><p class="alcim">Adatmódosítás</p></center>
+<center><p class="subtitle">Adatmódosítás</p></center>
 
 <center>
 <form action="?controller=users&action=update" method="post">
@@ -13,7 +13,7 @@
 			<td><input type="password" name="password2" size="10" maxlength="50"></td>
 		</tr>
 		<tr>
-			<td><p class="szoveg" align="right">Új avatar:</p></td>
+			<td><p class="text" align="right">Új avatar:</p></td>
 			<td>
 				<script language="JavaScript">
 					function chooseAvatar() {
@@ -26,11 +26,11 @@
 			</td>
 		</tr>
 		<tr valign="top">
-			<td><p class="szoveg" align="right">E-mail címed:</p></td>
+			<td><p class="text" align="right">E-mail címed:</p></td>
 			<td><input type="text" name="email" value="{{email}}" size="20" maxlength="120"></td>
 		</tr>
 		<tr valign="top">
-			<td><p class="szoveg" align="right">Weblap címed:</p></td>
+			<td><p class="text" align="right">Weblap címed:</p></td>
 			<td>http:// <input type="text" name="website" value="{{website}}" size="20" maxlength="120"></td>
 		</tr>
 		<tr valign="top">

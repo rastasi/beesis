@@ -1,116 +1,123 @@
+a:link {
+	color: #85b1ff;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-a:link			{
-					margin-left:;
-					color: #85b1ff;
-					font-family: helveticia;
-					font-size: 13;
-					text-decoration: underline
-				}
+a:visited {
+	color: #85b1ff;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-a:visited 		{
-					margin-left:;
-					color: #85b1ff;
-					font-family: helveticia;
-					font-size: 13;
-					text-decoration: underline
-				}
-								
-a:active 		{
-					margin-left: ;
-					color: #85b1ff;
-					font-family;
-					helveticia;
-					font-size: 13;
-					text-decoration: underline
-				}
-								
-a:hover 		{
-					margin-left: ;
-					color: white;
-					font-family: helveticia;
-					font-size: 13;
-					text-decoration: underline
-				}
-									
-.bg 			{
-					background-color: black; font-size: 13; color: white
-				}
-.bg2 			{
-					background-color: black; font-size: 13; color: white
-				}
-.bg3 			{
-					background-color: black; font-size: 13; color: white
-				}
+a:active {
+	color: #85b1ff;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-.menu_font 		{
-					font-weight: bold; 
-					text-align: center; 
-					font-variant: small-caps; 
-					background-color: #31415f; 
-					border-color: black; 
-					border-width:1px; 
-					border-style: solid; 
-					color: white
-				}
+a:hover {
+	color: white;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-.nev 			{
-					font-size: 14; 
-					margin-bottom: 2; 
-					margin-top: 2
-				}
-.szegely		{
-					border-style: solid; 
-					border-width: 1px;
-					border-color: #31415f;
-				}
-.nagyszegely	{
-					border-style: solid; 
-					border-width: 1px;
-					color: black;
-				}
+.bg {
+	background-color: black;
+	font-size: 13px;
+	color: white;
+}
 
-.tema			{
-					font-size: 16; 
-					margin: 10
-				}
-.topicsor		{
-					background-color: #31415f;
-				}
+.bg_alt {
+	background-color: black;
+	font-size: 13px;
+	color: white;
+}
 
-.alcim 			{
-					font-weight: bold; 
-					text-align: center; 
-					font-variant: small-caps; 
-					background-color: #31415f; 
-					border-color: #31415f; 
-					border-width: 1px; 
-					border-style: solid; 
-					color: white
-				}
+.sidebar_bg {
+	background-color: black;
+	font-size: 13px;
+	color: white;
+}
 
-input, textarea, select, option 
-				{
-					background-color: #31415f; 
-					color: white; 
-					border-style: solid; 
-					border-width: 1px; 
-					border-color: black; 
-					font-size: 13
-				}
+.menu_font {
+	font-weight: bold;
+	text-align: center;
+	font-variant: small-caps;
+	background-color: #31415f;
+	border-color: black;
+	border-width: 1px;
+	border-style: solid;
+	color: white;
+}
 
-.alap 			{
-					font-size: 11;
-					background-color: black;
-					color: #85b1ff;
-					
-				}
-.szoveg			{
-					color: #85b1ff;
-				}
+.username {
+	font-size: 14px;
+	margin-bottom: 2px;
+	margin-top: 2px;
+}
 
-.focim 			{
-					font-size: 30; 
-					text-align: center; 
-					margin: 3;
-					color: white;
-				}
+.border {
+	border-style: solid;
+	border-width: 1px;
+	border-color: #31415f;
+}
+
+.wide_border {
+	border-style: solid;
+	border-width: 1px;
+	color: black;
+}
+
+.topic {
+	font-size: 16px;
+	margin: 10px;
+}
+
+.topic_row {
+	background-color: #31415f;
+}
+
+.subtitle {
+	font-weight: bold;
+	text-align: center;
+	font-variant: small-caps;
+	background-color: #31415f;
+	border-color: #31415f;
+	border-width: 1px;
+	border-style: solid;
+	color: white;
+}
+
+input,
+textarea,
+select,
+option {
+	background-color: #31415f;
+	color: white;
+	border-style: solid;
+	border-width: 1px;
+	border-color: black;
+	font-size: 13px;
+}
+
+.base {
+	font-size: 11px;
+	background-color: black;
+	color: #85b1ff;
+}
+
+.text {
+	color: #85b1ff;
+}
+
+.title {
+	font-size: 30px;
+	text-align: center;
+	margin: 3px;
+	color: white;
+}

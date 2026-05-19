@@ -1,4 +1,4 @@
-<center><p class="alcim">Privát üzenet</p></center>
+<center><p class="subtitle">Privát üzenet</p></center>
 <center>
 {{message_card}}
 <br>

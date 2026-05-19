@@ -21,7 +21,7 @@ class BaseController {
         $content = $this->template->render("views/$controller_dir/$action_name.tpl");
 
         $layout = new Template();
-        $layout->assign('site_title',   e($config['site_title']));
+        $layout->assign('site_title',   $config['site_title']);
         $layout->assign('theme',        e(current_theme()));
         $layout->assign('admin_banner', is_admin() ? '<p class="alert">Figyelem!<br>ADMIN MÓD</p>' : '');
         $layout->assign('sidebar',      $this->render_sidebar());

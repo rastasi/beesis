@@ -1,4 +1,4 @@
-<center><p class="alcim">Regisztráció</p></center>
+<center><p class="subtitle">Regisztráció</p></center>
 
 <center>
 <p>{{status_message}}</p>
@@ -7,7 +7,7 @@
 	{{csrf_field}}
 	<table border="0" width="450" cellpadding="2" cellspacing="2">
 		<tr valign="top">
-			<td><p class="szoveg" align="right">Nickneved:</p></td>
+			<td><p class="text" align="right">Nickneved:</p></td>
 			<td><input type="text" name="username" size="10" maxlength="10"></td>
 		</tr>
 		<tr valign="top">
@@ -19,7 +19,7 @@
 			<td><input type="password" name="password2" size="10" maxlength="50"></td>
 		</tr>
 		<tr>
-			<td><p class="szoveg" align="right">Avatar:</p></td>
+			<td><p class="text" align="right">Avatar:</p></td>
 			<td>
 				<script language="JavaScript">
 					function chooseAvatar() {
@@ -31,11 +31,11 @@
 			</td>
 		</tr>
 		<tr valign="top">
-			<td><p class="szoveg" align="right">E-mail címed:</p></td>
+			<td><p class="text" align="right">E-mail címed:</p></td>
 			<td><input type="text" name="email" size="20" maxlength="120"></td>
 		</tr>
 		<tr valign="top">
-			<td><p class="szoveg" align="right">Weblap címed:</p></td>
+			<td><p class="text" align="right">Weblap címed:</p></td>
 			<td>http:// <input type="text" name="website" size="20" maxlength="120"></td>
 		</tr>
 		<tr valign="top">

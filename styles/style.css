@@ -1,120 +1,121 @@
+a:link {
+	color: black;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-a:link			{
-					margin-left:;
-					color: black;
-					font-family: helveticia;
-					font-size: 13;
-					text-decoration: underline
-				}
+a:visited {
+	color: black;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-a:visited 		{
-					margin-left:;
-					color: black;
-					font-family: helveticia;
-					font-size: 13;
-					text-decoration: underline
-				}
-								
-a:active 		{
-					margin-left: ;
-					color: black;
-					font-family;
-					helveticia;
-					font-size: 13;
-					text-decoration: underline
-				}
-								
-a:hover 		{
-					margin-left: ;
-					color: #4a79cd;
-					font-family: helveticia;
-					font-size: 13;
-					text-decoration: underline			
-				}
-									
-.bg 			{
-					background-color: #eeeee6; font-size: 13
-				}
-.bg2 			{
-					background-color: ; font-size: 13
-				}
-.bg3 			{
-					background-color: ; font-size: 13
-				}
+a:active {
+	color: black;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-.menu_font 		{
-					font-weight: bold; 
-					text-align: center; 
-					font-variant: small-caps; 
-					background-color: #4a79cd; 
-					border-color: black; 
-					border-width:1px; 
-					border-style:solid; 
-					color: white
-				}
-				
-.alert	 		{
-					font-weight: bold; 
-					text-align: center; 
-					font-variant: small-caps; 
-					background-color: #ff0000; 
-					border-color: black; 
-					border-width:1px; 
-					border-style:solid; 
-					color: white
-				}
+a:hover {
+	color: #4a79cd;
+	font-family: helvetica;
+	font-size: 13px;
+	text-decoration: underline;
+}
 
-				
-.nev 			{
-					font-size: 14; 
-					margin-bottom: 2; 
-					margin-top: 2
-				}
-.szegely		{
-					border-style: solid; 
-					border-width: 1px;
-				}
-				
-.nagyszegely	{
-					border-style: solid; 
-					border-width: 1px;
-					color: black;
-				}
-.tema			{
-					font-size: 16; 
-					margin: 10
-				}
-.topicsor		{
-					background-color: #e6e6df;
-				}
+.bg {
+	background-color: #eeeee6;
+	font-size: 13px;
+}
 
-.alcim 			{
-					font-weight: bold; 
-					text-align: center; 
-					font-variant: small-caps; 
-					background-color: #4a79cd; 
-					border-color: black; 
-					border-width: 1px; 
-					border-style: solid; 
-					color: white
-				}
+.bg_alt {
+	font-size: 13px;
+}
 
-input, textarea, select, option 
-				{
-					background-color: #eeeee6; 
-					color: black; 
-					border-style: solid; 
-					border-width: 1px; 
-					border-color: black; 
-					font-size: 13
-				}
+.sidebar_bg {
+	font-size: 13px;
+}
 
-.alap 			{
-					font-size: 11
-				}
+.menu_font {
+	font-weight: bold;
+	text-align: center;
+	font-variant: small-caps;
+	background-color: #4a79cd;
+	border-color: black;
+	border-width: 1px;
+	border-style: solid;
+	color: white;
+}
 
-.focim 			{
-					font-size: 30; 
-					text-align: center; 
-					margin: 3;
-				}
+.alert {
+	font-weight: bold;
+	text-align: center;
+	font-variant: small-caps;
+	background-color: #ff0000;
+	border-color: black;
+	border-width: 1px;
+	border-style: solid;
+	color: white;
+}
+
+.username {
+	font-size: 14px;
+	margin-bottom: 2px;
+	margin-top: 2px;
+}
+
+.border {
+	border-style: solid;
+	border-width: 1px;
+}
+
+.wide_border {
+	border-style: solid;
+	border-width: 1px;
+	color: black;
+}
+
+.topic {
+	font-size: 16px;
+	margin: 10px;
+}
+
+.topic_row {
+	background-color: #e6e6df;
+}
+
+.subtitle {
+	font-weight: bold;
+	text-align: center;
+	font-variant: small-caps;
+	background-color: #4a79cd;
+	border-color: black;
+	border-width: 1px;
+	border-style: solid;
+	color: white;
+}
+
+input,
+textarea,
+select,
+option {
+	background-color: #eeeee6;
+	color: black;
+	border-style: solid;
+	border-width: 1px;
+	border-color: black;
+	font-size: 13px;
+}
+
+.base {
+	font-size: 11px;
+}
+
+.title {
+	font-size: 30px;
+	text-align: center;
+	margin: 3px;
+}

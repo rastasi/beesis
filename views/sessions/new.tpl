@@ -1,4 +1,4 @@
-<center><p class="alcim">Bejelentkezés</p></center>
+<center><p class="subtitle">Bejelentkezés</p></center>
 
 <center>
 {{login_status}}

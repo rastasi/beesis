@@ -1,4 +1,4 @@
-<center><p class="alcim">Új Kategória létrehozása</p></center>
+<center><p class="subtitle">Új Kategória létrehozása</p></center>
 <form action="?controller=categories&action=create" method="post" style="margin-left: 10">
 	{{csrf_field}}
 	Kategória neve: <input type="text" name="name" size="20" style="margin-bottom: 5"><br>

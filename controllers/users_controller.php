@@ -119,9 +119,9 @@ class UsersController extends BaseController {
             $card_html =
                 '<table border="0" width="100%" cellpadding="30"><tr valign="top">' .
                 '<td width="100"><center>' .
-                '<img src="' . e($user[4]) . '" width="100" height="100" class="szegely">' .
-                '<p class="nev">' . e($user[1]) . '</p>' .
-                '<p class="nev">' . $rank . '</p>' .
+                '<img src="' . e($user[4]) . '" width="100" height="100" class="border">' .
+                '<p class="username">' . e($user[1]) . '</p>' .
+                '<p class="username">' . $rank . '</p>' .
                 '</center></td>' .
                 '<td>' .
                 'Honlap: <a href="' . e(safe_url('http://' . $user[5])) . '" target="_blank">' . e($user[5]) . '</a><br>' .
@@ -132,7 +132,7 @@ class UsersController extends BaseController {
 
         $popup = new Template();
         global $config;
-        $popup->assign('site_title', e($config['site_title']));
+        $popup->assign('site_title', $config['site_title']);
         $popup->assign('theme',      e(current_theme()));
         $popup->assign('card',       $card_html);
         echo $popup->render('views/users/show.tpl');
