@@ -21,8 +21,8 @@ services:
           - beesis-db
   beesis:
     container_name: beesis
-    platform: linux/x86_64
-    image: nouphet/docker-php4
+    platform: linux/amd64
+    image: ghcr.io/rastasi/docker-php4:latest
     environment: {}
     expose:
       - "3000"

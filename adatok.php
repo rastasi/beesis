@@ -22,7 +22,7 @@ $bazis_user = 'root';
 $bazis_jelszo ='toor';
 
 // Az atatb�zis-szerveren bel�l haszn�land� adatb�zis neve.
-$bazis_nev = 'bsys_forum';
+$bazis_nev = 'database';
 
 // Itt adhatod meg hogy ha a bejelentkezett felhaszn�l� nem haszn�lja f�rumot, h�ny m�sodperc ut�n szedje ki a rendszer az Online Felhaszn�l�k list�j�b�l.
 $online_limit = 60;
