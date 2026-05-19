@@ -7,4 +7,4 @@ stop:
 	docker compose down
 
 dbload:
-	docker compose exec -T beesis-db mysql -uroot -ptoor database < start.sql
+	docker compose exec -T beesis-db mysql -uroot -ptoor --default-character-set=utf8 database < start.sql

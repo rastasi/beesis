@@ -1,11 +1,11 @@
 <?php
-session_start();
+include 'lib/bootstrap.php';
 print '
 
 <html>
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-2">
-<title>Válassz avatart!</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>VĂĄlassz avatart!</title>
 <link href="style.css" type=text/css rel=stylesheet> 
 </head>
 <body class="bg">';

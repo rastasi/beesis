@@ -1,40 +1,40 @@
 <?php
 
-//Ez a f�jl tartalmazza a BeeSis rendszer be�ll�t�sait.
+//Ez a fájl tartalmazza a BeeSis rendszer beállításait.
 
 
-// A BeeSis �ltal haszn�lt adminisztr�ci�s jelsz�
+// A BeeSis által használt adminisztrációs jelszó
 $adminpass = 'cicus';
 
-// Az alap�rtelmezett st�luslap. A v�laszt�k a 'styles' k�nyvt�rban tal�lhat�.
+// Az alapértelmezett stíluslap. A választók a 'styles' könyvtárban találhatók.
 $style = 'style.css';
 
-// A c�msorban �s a fejl�cben megjelen�tend� c�m
+// A címsorban és a fejlécben megjelenítendő cím
 $cim = "Babylon's System Corporation";
 
-// A MySQL adatb�zis-szerver neve
+// A MySQL adatbázis-szerver neve
 $bazis_host = 'beesis-db';
 
-// Felhaszn�l�n�v a MySQL Adatb�zishoz
+// Felhasználónév a MySQL Adatbázishoz
 $bazis_user = 'root';
 
-// A felaszn�l�n�vhez tartoz� jelsz�.
+// A felasználónévhez tartozó jelszó.
 $bazis_jelszo ='toor';
 
-// Az atatb�zis-szerveren bel�l haszn�land� adatb�zis neve.
+// Az atatbázis-szerveren belül használandó adatbázis neve.
 $bazis_nev = 'database';
 
-// Itt adhatod meg hogy ha a bejelentkezett felhaszn�l� nem haszn�lja f�rumot, h�ny m�sodperc ut�n szedje ki a rendszer az Online Felhaszn�l�k list�j�b�l.
+// Itt adhatod meg hogy ha a bejelentkezett felhasználó nem használja fórumot, hány másodperc után szedje ki a rendszer az Online Felhasználók listájából.
 $online_limit = 60;
 
-//Egy oldalon egyszerre megjelen�tett hozz�sz�l�sok sz�ma.
+//Egy oldalon egyszerre megjelenített hozzászólások száma.
 $pagelimit = 10;
 
-// A BeeSis rendszeren bel�l �rv�nyes h�zirend. Amennyiben egy felhaszn�l� ezt megs�rti, aj�nlatos a t�r�lni a rendszerb�l. (A ' jel haszn�lata szintaktikai hib�t okoz, k�rlek mell�zd)
+// A BeeSis rendszeren belül érvényes házirend. Amennyiben egy felhasználó ezt megsérti, ajánlatos a törölni a rendszerből. (A ' jel használata szintaktikai hibát okoz, kérlek mellőzd)
 $manual = '
-K�rlek figyelmesen olvasd el ezt a szab�lyzatot, a k�s�bbi gondok elker�l�s�nek �rdek�ben.
-Az oldalon tiltott minden agresszi�t kiv�lt�, s�t�nista, rasszista vagy fasiszta t�ma �s al��r�s.
-Hungarist�k k�m�ljenek.
+Kérlek figyelmesen olvasd el ezt a szabályzatot, a későbbi gondok elkerülésének érdekében.
+Az oldalon tiltott minden agressziót kiváltó, sátánista, rasszista vagy fasiszta téma és aláírás.
+Hungaristák kíméljenek.
 ';
 
 ?>
