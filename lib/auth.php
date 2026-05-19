@@ -1,21 +1,23 @@
 <?php
 
-// Auth helper-ek. PHP 4 register_globals világban a session-változók
-// global scope-ban vannak, így itt csak olvassuk őket.
+// Auth helper-ek. A session-változókat olvassák.
 
 function is_logged_in() {
-    global $nev;
-    return isset($nev) && $nev != '';
+    return isset($_SESSION['username']) && $_SESSION['username'] != '';
 }
 
 function is_admin() {
-    global $admin, $adminpass;
-    return isset($admin) && $admin == $adminpass;
+    global $config;
+    return isset($_SESSION['admin']) && $_SESSION['admin'] == $config['admin_password'];
 }
 
-function current_user() {
-    global $nev;
-    return isset($nev) ? $nev : '';
+function current_username() {
+    return isset($_SESSION['username']) ? $_SESSION['username'] : '';
+}
+
+function current_theme() {
+    global $config;
+    return isset($_SESSION['theme']) && $_SESSION['theme'] != '' ? $_SESSION['theme'] : $config['default_style'];
 }
 
 ?>

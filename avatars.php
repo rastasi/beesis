@@ -1,46 +1,17 @@
 <?php
 include 'lib/bootstrap.php';
-print '
 
-<html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>Válassz avatart!</title>
-<link href="style.css" type=text/css rel=stylesheet> 
-</head>
-<body class="bg">';
-
-if(isset($uj_avatar))
-{
-$uj_nickavatar = $uj_avatar;
-
-print '<body onLoad="window.close()"></body>
-</body>';
-
+$rows_html = '';
+$dir = opendir('./avatars');
+while (($entry = readdir($dir)) !== false) {
+    if ($entry == '.' || $entry == '..' || $entry == '.keep') continue;
+    $entry_e = e($entry);
+    $rows_html .= '<p><a href="#" onclick="chooseAvatar(\'' . $entry_e . '\'); return false;">'.
+                  '<img src="avatars/' . $entry_e . '" border="0" width="100" height="100"></a></p>';
 }
-else
-{
+closedir($dir);
 
-$hirek = opendir('./avatars');
-while (false !== ($hir = readdir($hirek)))
-
-	{ 
-    if ($hir != "." && $hir != "..")
-    
-    		{
-    				
-    				print '<p>';
-    				print '<a href="avatars.php?uj_avatar='. $hir .'">';
-    				print '<img src="avatars/' . $hir . '" border="0" width="100" height="100"></a></p>';
-
-    		}
-
-	}
-closedir( $hirek );
-
-
-}
+$t = new Template();
+$t->assign('avatar_rows', $rows_html);
+echo $t->render('views/users/avatar_picker.tpl');
 ?>
-
-</body>
-</html>
